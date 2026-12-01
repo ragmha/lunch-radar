@@ -1,0 +1,10 @@
+{
+  "name": "lunch-radar",
+  "version": "0.1.0",
+  "description": "Read-only access to today's public lunch menus in Keilaniemi, Espoo, through MCP.",
+  "license": "MIT",
+  "keywords": ["lunch", "menu", "keilaniemi", "mcp"],
+  "skills": ["skills/"],
+  "mcpServers": ".mcp.json"
+}
+

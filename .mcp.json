@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lunch-radar": {
+      "type": "stdio",
+      "command": "cargo",
+      "args": ["run", "--quiet", "--release", "--manifest-path", "${PLUGIN_ROOT}/Cargo.toml"],
+      "tools": ["*"]
+    }
+  }
+}
